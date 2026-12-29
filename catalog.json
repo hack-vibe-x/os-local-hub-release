@@ -1,0 +1,4 @@
+{
+ "body": "{\"at\":1798532031293,\"items\":{\"hub\":{\"version\":\"20261229-171103-2a76586\",\"commit\":\"2a76586\",\"subject\":\"다른 맥에는 허브만 주고, 앱은 그 허브에서 눌러 받게 한다\",\"at\":1798531878083,\"name\":\"로컬 허브\",\"asset\":963757955,\"size\":75420490,\"sha256\":\"74b6f0933db4f6b06d92dccce0d4f833eee85f641e7cd95ba10e126a243aa667\"}}}",
+ "sig": "fS4U0QdmqcdG4ohaaVj08n2CWhluFpr6tkBmsLrAB+iPzr8Vs5+E9Rg/dyLMZ8pf3IpExmA4delbgsvf6hhfDg=="
+}
